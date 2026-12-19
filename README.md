@@ -26,7 +26,7 @@ The APK ends up in `app/build/outputs/apk/release/`.
 Logging in is optional. Without it you can still search for and play any channel. With it you get:
 
 - **Your followed channels** on the home screen, showing who is live.
-- **Auto-switch** to the next live channel you follow when a stream ends.
+- **Auto-switch prefers channels you follow** when a stream ends. Logged out, it picks the biggest stream in the same game.
 - **No ads** if your account has Turbo or is subscribed to the channel.
 
 ## Note
