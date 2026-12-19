@@ -21,6 +21,14 @@ Open the project in Android Studio, or run:
 
 The APK ends up in `app/build/outputs/apk/release/`.
 
+## Why log in?
+
+Logging in is optional. Without it you can still search for and play any channel. With it you get:
+
+- **Your followed channels** on the home screen, showing who is live.
+- **Auto-switch** to the next live channel you follow when a stream ends.
+- **No ads** if your account has Turbo or is subscribed to the channel.
+
 ## Note
 
 SleepStream is not affiliated with or endorsed by Twitch. It uses an unofficial API that may change or break without notice.
