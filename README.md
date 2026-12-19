@@ -4,7 +4,7 @@ SleepStream is an audio-only live stream player for Twitch, built for falling as
 
 ## Install
 
-1. Download `app-release.apk` from the latest [release](../../releases).
+1. Download the APK from the latest [release](../../releases/latest).
 2. Open it on your phone and allow installing from unknown sources.
 
 Requires Android 10 or later.
