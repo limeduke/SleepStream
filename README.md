@@ -27,12 +27,6 @@ SleepStream is not affiliated with or endorsed by Twitch. It uses an unofficial 
 
 Logging in happens on the service's own login page. The session is stored encrypted on the device and is only sent to the service itself.
 
-## Support
-
-If SleepStream helps you sleep, you can buy me a coffee:
-
-<a href="https://buymeacoffee.com/limeduke"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="50"></a>
-
 ## License
 
 [GPL-3.0](LICENSE)
