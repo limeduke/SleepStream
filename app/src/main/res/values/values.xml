@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">SleepStream</string>
+    <color name="bg">#0C0A09</color>
+    <style name="AppTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/bg</item>
+    </style>
+</resources>
